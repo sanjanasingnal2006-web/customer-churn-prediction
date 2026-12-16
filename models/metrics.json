@@ -1,0 +1,20 @@
+{
+  "best_model": "Logistic Regression",
+  "threshold": 0.62,
+  "cv_roc_auc": {
+    "Logistic Regression": 0.846,
+    "Random Forest": 0.8448,
+    "Gradient Boosting": 0.8337
+  },
+  "test_roc_auc": 0.8415,
+  "test_recall": 0.6925,
+  "test_precision": 0.5511,
+  "test_f1": 0.6137,
+  "top_features": [
+    "tenure",
+    "InternetService",
+    "MonthlyCharges",
+    "Contract",
+    "TotalCharges"
+  ]
+}

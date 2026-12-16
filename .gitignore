@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.pytest_cache/
+.ipynb_checkpoints/
+# the model is re-created by running src/train.py
+models/*.joblib
